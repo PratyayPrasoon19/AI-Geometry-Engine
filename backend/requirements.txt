@@ -1,0 +1,6 @@
+python-dotenv
+os
+json
+flask
+flask-core
+google.generativeai
