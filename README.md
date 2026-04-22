@@ -93,10 +93,6 @@ http://localhost:3000
 4. Backend returns JSON  
 5. Canvas draws the shapes automatically
 
-## Deliverable
-
-This code is provided as part of the **Miran World AI/ML task**.
-
 ## Author
 
 **Pratyay Prasoon**
